@@ -699,6 +699,7 @@ document.getElementById('kit').innerHTML=KIT.map(tool).join('').repeat(2);
 /* recent work (sample) */
 const work=[
   {s:'gunawarman-timeless',t:'Gunawarman Timeless',d:'The hotel’s first proper film',di:'Film pertama The Gunawarman',k:'Brand film',ki:'Brand film',tools:['notion'],c:'c-photo',h:'<img src="vid/gunawarman.jpg" alt="">',v:'vid/gunawarman.mp4'},
+  {s:'gunawarman-miles',t:'Gunawarman Miles',d:'Morning runs that end at breakfast',di:'Lari pagi yang berakhir di sarapan',k:'Activation',ki:'Aktivasi',tools:['notion','gslides','metaads'],c:'c-photo',h:'<img src="miles/cover.jpg" alt="">'},
   {s:'golden-grain',t:'The Golden Grain',d:'Claiming the best nasi goreng in South Jakarta',di:'Klaim nasi goreng terenak se-Jakarta Selatan',k:'Campaign',ki:'Kampanye',tools:['metaads'],c:'c-photo',h:'<img src="gg/cover.jpg" alt="">'},
   {s:'kafetaria',t:'Kafetaria',d:'Turning The Blooms into Kafetaria',di:'Mengubah The Blooms jadi Kafetaria',k:'Rebrand',ki:'Rebrand',tools:['metaads'],c:'c-photo',h:'<img src="kaf/cover.jpg" alt="">',v:'vid/kafetaria.mp4'},
   {s:'samsara-samudra',t:'Luxury Phinisi',d:'Monthly newsletters that sell yacht trips',di:'Newsletter bulanan buat jualan trip yacht',k:'Email & collateral',ki:'Email & brosur',tools:['brevo','metaads','notion','canva'],c:'c-photo',h:'<img src="vid/samsara.jpg" alt="">',v:'vid/samsara.mp4'},
@@ -720,6 +721,16 @@ const TEMPLATE={client:'Client name',role:'Your role',year:'2026',
   slots:['Add a number if allowed','Add a number if allowed','Add a number if allowed'],
   shots:['Hero detail','Process or before','Close-up','In use, in the wild']};
 const CASES={
+  'gunawarman-miles':{client:'The Gunawarman, Syah Establishments',role:'Marketing Lead: concept, brief and campaign',year:'2025',
+    prob:['Breakfast was the quiet part of the day.','The hotel needed a reason for people to show up in the morning, and to stay for breakfast once they were there.'],
+    steps:[['Host the communities','Running and cycling communities started their sessions at the hotel. They brought the crowd; we gave them a place to start and finish.'],
+      ['A breakfast to come back for','A special breakfast bundle built around smoothies and bakery, made for people who had just finished a run.'],
+      ['A code for every community','Each community got its own unique code, so we could see who came back for breakfast after the event.']],
+    pull:'Get them out of bed for the run. Keep them for breakfast.',
+    result:'The breakfast bundle sold, and breakfast traffic went up after each session. The unique codes showed it was the communities coming back. The events also brought in B2B leads for breakfast.',
+    slots:[],
+    film:{src:'vid/miles-film.mp4',poster:'vid/miles-film.jpg',cap:'Gunawarman Miles recap, 42 seconds. Sound on.'},
+    shots:[]},
   'gunawarman-timeless':{client:'The Gunawarman, Syah Establishments',role:'Marketing Lead: concept, brief and campaign',year:'2025',
     prob:['A beautiful hotel with no film to show for it.','The Gunawarman had never had a proper video, so nothing showed what a stay there actually feels like. The hotel and its restaurants needed something to get people talking about them again.'],
     steps:[['One stay, start to finish','The film follows a guest from the front door to the last drink: check-in, the room, in-room dining, dinner at Sofia, the bar.'],
