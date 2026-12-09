@@ -698,6 +698,7 @@ document.getElementById('kit').innerHTML=KIT.map(tool).join('').repeat(2);
 
 /* recent work (sample) */
 const work=[
+  {s:'gunawarman-timeless',t:'Gunawarman Timeless',d:'The hotel’s first proper film',di:'Film pertama The Gunawarman',k:'Brand film',ki:'Brand film',tools:['notion'],c:'c-photo',h:'<img src="vid/gunawarman.jpg" alt="">',v:'vid/gunawarman.mp4'},
   {s:'golden-grain',t:'The Golden Grain',d:'Claiming the best nasi goreng in South Jakarta',di:'Klaim nasi goreng terenak se-Jakarta Selatan',k:'Campaign',ki:'Kampanye',tools:['metaads'],c:'c-photo',h:'<img src="gg/cover.jpg" alt="">'},
   {s:'kafetaria',t:'Kafetaria',d:'Turning The Blooms into Kafetaria',di:'Mengubah The Blooms jadi Kafetaria',k:'Rebrand',ki:'Rebrand',tools:['metaads'],c:'c-photo',h:'<img src="kaf/cover.jpg" alt="">',v:'vid/kafetaria.mp4'},
   {s:'samsara-samudra',t:'Luxury Phinisi',d:'Monthly newsletters that sell yacht trips',di:'Newsletter bulanan buat jualan trip yacht',k:'Email & collateral',ki:'Email & brosur',tools:['brevo','metaads','notion','canva'],c:'c-photo',h:'<img src="vid/samsara.jpg" alt="">',v:'vid/samsara.mp4'},
@@ -719,6 +720,17 @@ const TEMPLATE={client:'Client name',role:'Your role',year:'2026',
   slots:['Add a number if allowed','Add a number if allowed','Add a number if allowed'],
   shots:['Hero detail','Process or before','Close-up','In use, in the wild']};
 const CASES={
+  'gunawarman-timeless':{client:'The Gunawarman, Syah Establishments',role:'Marketing Lead: concept, brief and campaign',year:'2025',
+    prob:['A beautiful hotel with no film to show for it.','The Gunawarman had never had a proper video, so nothing showed what a stay there actually feels like. The hotel and its restaurants needed something to get people talking about them again.'],
+    steps:[['One stay, start to finish','The film follows a guest from the front door to the last drink: check-in, the room, in-room dining, dinner at Sofia, the bar.'],
+      ['A name to hold it together','I called it Jakarta’s Finest, Gunawarman Timeless. It says what the hotel is without shouting it.'],
+      ['Brief, then the campaign','I wrote the brief for Samali Brothers and ran the campaign around the film once it was out.']],
+    pull:'Not a tour of the hotel. A stay, from the door to the last drink.',
+    result:'Add the outcome here: what changed after the film went out.',
+    slots:[],
+    film:{src:'vid/gunawarman-film.mp4',poster:'vid/gunawarman-film.jpg',cap:'Jakarta’s Finest, Gunawarman Timeless. 90 seconds, sound on.',wide:true},
+    filmCredit:'Film by Samali Brothers. Concept, brief and campaign by me.',
+    shots:[['gw/table.jpg','Dinner at Sofia','wide nat'],['gw/bed.jpg','The room','nat'],['gw/pour.jpg','The last drink','nat'],['gw/night.jpg','The Gunawarman at night','wide nat']]},
   'golden-grain':{client:'The Gunawarman',role:'Concept: the campaign idea and plan. Executed by the team after I left.',year:'2025',
     prob:['Guests kept saying it was the best nasi goreng they’d had. Nobody outside the hotel knew.','So we decided to say it out loud: the best nasi goreng in South Jakarta, served at The Gunawarman.'],
     steps:[['Ads behind the claim','Planned Meta Ads to push the campaign to people in South Jakarta who go out to eat.'],
